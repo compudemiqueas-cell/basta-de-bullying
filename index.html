@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hablemos del Bullying</title>
+
+    <style>
+        /* ESTILOS GENERALES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background-color: #3f51b5;
+            color: white;
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        /* MENU */
+        nav {
+            background-color: #283593;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffeb3b;
+        }
+
+        /* SECCIONES */
+        section {
+            background-color: white;
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #3f51b5;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #3f51b5;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            margin-top: 20px;
+            color: #444;
+        }
+
+        p {
+            margin-bottom: 15px;
+        }
+
+        /* SECCION PRINCIPAL */
+        .inicio {
+            text-align: center;
+            padding: 60px 30px;
+        }
+
+        .inicio h2 {
+            border: none;
+            font-size: 32px;
+        }
+
+        .destacado {
+            background-color: #e8eaf6;
+            border-left: 5px solid #3f51b5;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 5px;
+        }
+
+        /* TARJETAS */
+        .contenedor-tarjetas {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            flex: 1;
+            min-width: 250px;
+            background-color: #f4f6f8;
+            padding: 20px;
+            border-radius: 10px;
+            border-top: 4px solid #3f51b5;
+        }
+
+        .tarjeta h3 {
+            color: #3f51b5;
+            margin-top: 0;
+        }
+
+        /* LISTAS */
+        ul {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* SECCION DE AYUDA */
+        .ayuda {
+            background-color: #fff3e0;
+            border-left: 5px solid #ff9800;
+        }
+
+        /* BOTON */
+        .boton {
+            display: inline-block;
+            background-color: #3f51b5;
+            color: white;
+            padding: 12px 22px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .boton:hover {
+            background-color: #283593;
+        }
+
+        /* FORMULARIO */
+        form {
+            margin-top: 20px;
+        }
+
+        input,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            background-color: #3f51b5;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background-color: #283593;
+        }
+
+        /* PIE DE PAGINA */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        /* PARA CELULARES */
+        @media (max-width: 600px) {
+
+            header h1 {
+                font-size: 30px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+
+            section {
+                margin: 15px;
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header>
+        <h1>Hablemos del Bullying</h1>
+        <p>Informate, actuá y ayudá a construir un mundo sin violencia.</p>
+    </header>
+
+
+    <!-- MENU DE NAVEGACION -->
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#bullying">Bullying</a>
+        <a href="#ciberbullying">Ciberbullying</a>
+        <a href="#prevenir">Prevención</a>
+        <a href="#ayuda">¿Qué hacer?</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+
+    <!-- INICIO -->
+    <section id="inicio" class="inicio">
+        <h2>No estás solo</h2>
+
+        <p>
+            El bullying y el ciberbullying pueden afectar seriamente a las personas.
+            Hablar del problema, informarse y pedir ayuda son algunos de los primeros
+            pasos para combatir estas situaciones.
+        </p>
+
+        <div class="destacado">
+            <strong>Recordá:</strong> nadie merece ser maltratado, humillado o acosado.
+            Si vos o alguien que conocés está sufriendo bullying, es importante hablar
+            con una persona adulta de confianza.
+        </div>
+
+        <a href="#bullying" class="boton">Conocé más</a>
+    </section>
+
+
+    <!-- BULLYING -->
+    <section id="bullying">
+        <h2>¿Qué es el bullying?</h2>
+
+        <p>
+            El bullying es una forma de violencia que ocurre cuando una persona o un
+            grupo molesta, agrede, humilla o excluye repetidamente a otra persona.
+            Puede ocurrir principalmente en la escuela, pero también en otros espacios
+            donde las personas se relacionan.
+        </p>
+
+        <h3>Algunos tipos de bullying son:</h3>
+
+        <div class="contenedor-tarjetas">
+
+            <div class="tarjeta">
+                <h3>Bullying físico</h3>
+                <p>
+                    Incluye golpes, empujones, patadas o cualquier tipo de agresión
+                    física.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Bullying verbal</h3>
+                <p>
+                    Incluye insultos, burlas, amenazas, apodos ofensivos o comentarios
+                    para humillar a otra persona.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Bullying social</h3>
+                <p>
+                    Ocurre cuando se busca aislar o excluir a una persona de un grupo,
+                    inventando rumores o haciendo que otros no se relacionen con ella.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CIBERBULLYING -->
+    <section id="ciberbullying">
+        <h2>¿Qué es el ciberbullying?</h2>
+
+        <p>
+            El ciberbullying es el acoso que ocurre a través de internet y las
+            tecnologías digitales. Puede suceder mediante redes sociales, videojuegos,
+            aplicaciones de mensajería o cualquier otro medio digital.
+        </p>
+
+        <h3>Algunos ejemplos:</h3>
+
+        <ul>
+            <li>Enviar mensajes ofensivos o amenazas.</li>
+            <li>Publicar fotos o videos de una persona para humillarla.</li>
+            <li>Crear perfiles falsos para molestar a alguien.</li>
+            <li>Compartir información privada sin permiso.</li>
+            <li>Difundir rumores por redes sociales.</li>
+            <li>Excluir a una persona de grupos digitales intencionalmente.</li>
+        </ul>
+
+        <div class="destacado">
+            A diferencia del bullying tradicional, el ciberbullying puede continuar
+            incluso fuera de la escuela y difundirse rápidamente a muchas personas.
+        </div>
+    </section>
+
+
+    <!-- PREVENCION -->
+    <section id="prevenir">
+        <h2>¿Cómo podemos prevenirlo?</h2>
+
+        <div class="contenedor-tarjetas">
+
+            <div class="tarjeta">
+                <h3>Respetar a los demás</h3>
+                <p>
+                    Todas las personas merecen ser tratadas con respeto, sin importar
+                    sus diferencias.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>No ser cómplice</h3>
+                <p>
+                    No compartir burlas, fotos ofensivas ni participar en situaciones
+                    que puedan lastimar a otra persona.
+                </p>
+            </div>
+
+            <div class="tarjeta">
+                <h3>Hablar del problema</h3>
+                <p>
+                    Si vemos una situación de bullying, es importante informar a una
+                    persona adulta o autoridad de confianza.
+                </p>
+            </div>
+
+        </div>
+
+        <h3>En internet también podemos:</h3>
+
+        <ul>
+            <li>Pensar antes de publicar o compartir contenido.</li>
+            <li>Respetar la privacidad de otras personas.</li>
+            <li>No responder con violencia.</li>
+            <li>Bloquear y denunciar cuentas que acosen.</li>
+            <li>Guardar pruebas si es necesario realizar una denuncia.</li>
+        </ul>
+    </section>
+
+
+    <!-- QUE HACER -->
+    <section id="ayuda" class="ayuda">
+        <h2>¿Qué hacer si sufrís bullying o ciberbullying?</h2>
+
+        <p>
+            Si estás pasando por una situación de acoso, no tenés que enfrentarla solo.
+            Podés seguir estos pasos:
+        </p>
+
+        <ul>
+            <li><strong>Hablá con alguien de confianza.</strong> Puede ser un familiar, docente o amigo.</li>
+            <li><strong>No respondas con más violencia.</strong></li>
+            <li><strong>Contá lo que está pasando.</strong> Pedir ayuda no es ser débil.</li>
+            <li><strong>Guardá pruebas</strong> en caso de ciberbullying, como capturas de pantalla.</li>
+            <li><strong>Bloqueá o denunciá</strong> las cuentas que te estén acosando.</li>
+            <li><strong>Buscá apoyo.</strong> Es importante no sentirse solo frente a esta situación.</li>
+        </ul>
+
+        <div class="destacado">
+            <strong>Importante:</strong> si conocés a alguien que está sufriendo bullying,
+            no mires para otro lado. Escucharlo y acompañarlo puede hacer una gran
+            diferencia.
+        </div>
+    </section>
+
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+
+        <p>
+            Esta sección representa un espacio donde una persona podría comunicarse
+            para pedir información o expresar una situación relacionada con el bullying
+            o el ciberbullying.
+        </p>
+
+        <form>
+
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" placeholder="Escribí tu nombre">
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" placeholder="ejemplo@email.com">
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" rows="6"
+                placeholder="Escribí tu mensaje aquí..."></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+
+        </form>
+    </section>
+
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+        <p><strong>Hablemos del Bullying</strong></p>
+        <p>Trabajo práctico de Desarrollo de Solución Digital en HTML</p>
+        <p>© 2026</p>
+    </footer>
+
+</body>
+</html>
